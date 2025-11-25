@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+package-lock.json
+npm-debug.log
+yarn-error.log
+
+# Environment variables (jangan commit .env dengan secrets)
+.env
+.env.local
+.env.*.local
+
+# Database (local SQLite)
+*.db
+*.sqlite
+*.sqlite3
+dev.db
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Build & dist
+dist/
+build/
+
+# Logs
+logs/
+*.log
+
+# Prisma
+prisma/dev.db
+.prisma/client
+
+# Optional npm cache directory
+.npm
+
+# Optional REPL history
+.node_repl_history
+
+# Misc
+.cache/
+*.tmp
